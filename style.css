@@ -56,7 +56,7 @@ li > span { color: var(--soft); font-size: 14px; line-height: 26px; }
 .note { color: var(--soft); font-size: 13px; margin-bottom: 4px; }
 b { font-weight: 600; }
 #vitae h2 { margin-top: 44px; }
-#all-news h2 { margin-top: 170px; }
+#all-news h2 { margin-top: 90px; }
 #all-news h1 + h2 { margin-top: 40px; }
 article { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); border: 1px solid var(--line); border-radius: 6px; overflow: hidden; margin-bottom: 24px; }
 article img { aspect-ratio: 16 / 9; height: 100%; border: 0; }
