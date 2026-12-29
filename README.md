@@ -8,3 +8,4 @@ https://sangbeenpark.github.io/ 의 소스입니다. 빌드 과정이 없는 정
 - 소식 추가: `news.html`에 추가하고, `index.html`의 최근 4개도 함께 바꿉니다.
 - 사진 교체: `photo.jpg` (4:5 비율)
 - 색상과 글꼴: `style.css` 상단
+- `style.css`를 수정하면 각 HTML의 `style.css?v=...` 값도 바꿉니다. 그래야 방문자에게 새 디자인이 바로 보입니다.
