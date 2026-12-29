@@ -7,113 +7,86 @@
 <meta name="description" content="Sangbeen Park, integrated M.S./Ph.D. student in Life Sciences at POSTECH. Research interests: computational microbiology for skin health, cancer immunotherapy response prediction, and in silico drug indication and toxicity prediction.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,600&family=Noto+Sans+KR:wght@400;600&display=swap">
-<link rel="stylesheet" href="style.css?v=d07c703e">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css?v=30d522f5">
 </head>
 <body>
 <header>
+  <a class="face" href="index.html"><img src="photo.jpg" width="800" height="1000" alt="Portrait of Sangbeen Park"></a>
+  <div class="id">
+    <h1 class="name"><a href="index.html">Sangbeen Park</a></h1>
+    <p>Integrated M.S./Ph.D. student in Life Sciences, POSTECH</p>
+  </div>
   <nav aria-label="Main">
-    <a href="#about">About</a>
-    <a href="news.html">News</a>
-    <a href="#publications">Publications</a>
-    <a href="#presentations">Presentations</a>
-    <a href="vitae.html">Vitae</a>
-    <a href="#contact">Contact</a>
+      <a href="#research">Research</a>
+      <a href="news.html">News</a>
+      <a href="#publications">Publications</a>
+      <a href="presentations.html">Presentations</a>
+      <a href="writing.html">Writing</a>
+      <a href="vitae.html">Vitae</a>
+      <a href="contact.html">Contact</a>
   </nav>
+  <p class="out"><a href="https://scholar.google.com/citations?user=duagFVAAAAAJ">Google Scholar</a><a href="https://www.linkedin.com/in/sangbeen-park-8ba501316/">LinkedIn</a><a href="https://github.com/parksb0518">GitHub</a><a href="CV.pdf">CV (PDF)</a></p>
 </header>
 
 <main>
-  <section id="about">
-    <h1>Sangbeen Park</h1>
-    <p class="role">Integrated M.S./Ph.D. student in Life Sciences, POSTECH</p>
-    <p class="role">Computational microbiology · Cancer immunotherapy response prediction · In silico drug indication and toxicity prediction</p>
-    <p class="links"><a href="https://scholar.google.com/citations?user=duagFVAAAAAJ">Google Scholar</a><a href="https://www.linkedin.com/in/sangbeen-park-8ba501316/">LinkedIn</a><a href="https://github.com/parksb0518">GitHub</a><a href="CV.pdf">CV (PDF)</a></p>
-    <div class="bio">
-      <figure><img src="photo.jpg" width="800" height="1000" alt="Portrait of Sangbeen Park"></figure>
-      <p>I am a graduate student in Life Sciences at POSTECH in Pohang, Korea, advised by Sanguk Kim in the <a href="https://sbi.postech.ac.kr/">Structural Bioinformatics Lab</a>. My research interests are computational microbiology for precision skin health and cosmetology, multi-model analysis for predicting cancer immunotherapy response and supporting clinical decisions, and in silico prediction of drug indications and toxicity.</p>
-      <p>I design machine learning methods that account for confounders, so that biological signals hidden in large human cohorts can be found. In my first-author work, published in <a href="https://journals.asm.org/doi/full/10.1128/msystems.00840-26"><i>mSystems</i></a>, we used age-adjusted machine learning to identify facial skin microbes associated with skin quality among Korean women. I gave an oral presentation of this work at <a href="https://giw2026.ksbi.or.kr/">BIOINFO/GIW ISCB-Asia 2026</a>. I also received an Excellence Award in the 2026 POSTECH <a href="https://threeminutethesis.uq.edu.au">3MT (Three Minute Thesis)</a> Competition for my talk “Cutting Through the Noise of Age”, and contributed to a multiomics study of pediatric choroid plexus tumors published in <a href="https://link.springer.com/article/10.1186/s40478-024-01814-y"><i>Acta Neuropathologica Communications</i></a>.</p>
-      <p>As further work, I am developing a web tool that brings several prediction models together to estimate how patients will respond to cancer immunotherapy, with reports that clinicians can interpret.</p>
-      <p>I hope to build models that tell true biological signals apart from confounding ones, and to turn them into tools that support skin health and cancer care. If you work on related questions, I would be happy to hear from you.</p>
+  <section class="hero" id="about">
+    <div>
+      <h2>About me</h2>
+      <p>I am a graduate student at POSTECH in Pohang, Korea, advised by Sanguk Kim in the <a href="https://sbi.postech.ac.kr/">Structural Bioinformatics Lab</a>. I design machine learning methods that account for confounders, so that biological signals hidden in large human cohorts can be found.</p>
+      <p>In my first-author paper, age-adjusted machine learning identified facial skin microbes associated with skin quality among Korean women. <a href="https://journals.asm.org/doi/full/10.1128/msystems.00840-26">Read it in <i>mSystems</i></a></p>
+    </div>
+      <figure class="study" data-view="split">
+        <h3>Cutting through the noise of age</h3>
+        <div class="switch" role="group" aria-label="Choose a view">
+          <button type="button" id="view-all" data-to="all" aria-pressed="false">All ages together</button>
+          <button type="button" id="view-split" data-to="split" aria-pressed="true">Adjusted for age</button>
+        </div>
+        <svg viewBox="0 0 720 300" role="img" aria-label="Schematic. With all ages together, dots form a shapeless cloud. Split into age windows, one window shows a clear link between a microbe and skin quality.">
+          <path class="div" d="M240 10V290M480 10V290"/><path class="all" d="M110 150H610"/><path class="fit g0" d="M28 172L212 128"/><path class="fit g1" d="M268 236L452 64"/><path class="fit g2" d="M508 177L692 123"/><circle class="g0" r="7" style="--a:109px,144px;--b:34px,202px"/><circle class="g0" r="7" style="--a:117px,152px;--b:39px,213px"/><circle class="g0" r="7" style="--a:134px,114px;--b:49px,159px"/><circle class="g0" r="7" style="--a:145px,126px;--b:56px,175px"/><circle class="g0" r="7" style="--a:152px,110px;--b:59px,153px"/><circle class="g0" r="7" style="--a:164px,122px;--b:66px,169px"/><circle class="g0" r="7" style="--a:179px,124px;--b:75px,170px"/><circle class="g0" r="7" style="--a:188px,105px;--b:81px,143px"/><circle class="g0" r="7" style="--a:205px,148px;--b:90px,202px"/><circle class="g0" r="7" style="--a:213px,104px;--b:96px,141px"/><circle class="g0" r="7" style="--a:232px,163px;--b:106px,222px"/><circle class="g0" r="7" style="--a:235px,128px;--b:108px,173px"/><circle class="g0" r="7" style="--a:245px,129px;--b:114px,174px"/><circle class="g0" r="7" style="--a:264px,126px;--b:126px,169px"/><circle class="g0" r="7" style="--a:269px,79px;--b:128px,103px"/><circle class="g0" r="7" style="--a:282px,92px;--b:136px,121px"/><circle class="g0" r="7" style="--a:296px,118px;--b:144px,156px"/><circle class="g0" r="7" style="--a:304px,112px;--b:148px,148px"/><circle class="g0" r="7" style="--a:321px,87px;--b:158px,112px"/><circle class="g0" r="7" style="--a:331px,117px;--b:165px,153px"/><circle class="g0" r="7" style="--a:341px,92px;--b:170px,118px"/><circle class="g0" r="7" style="--a:355px,149px;--b:179px,196px"/><circle class="g0" r="7" style="--a:362px,76px;--b:183px,95px"/><circle class="g0" r="7" style="--a:380px,89px;--b:194px,112px"/><circle class="g0" r="7" style="--a:390px,85px;--b:199px,106px"/><circle class="g0" r="7" style="--a:395px,173px;--b:202px,227px"/><circle class="g1" r="7" style="--a:215px,189px;--b:275px,231px"/><circle class="g1" r="7" style="--a:227px,170px;--b:282px,212px"/><circle class="g1" r="7" style="--a:234px,162px;--b:286px,203px"/><circle class="g1" r="7" style="--a:251px,140px;--b:296px,180px"/><circle class="g1" r="7" style="--a:266px,159px;--b:305px,190px"/><circle class="g1" r="7" style="--a:275px,210px;--b:310px,227px"/><circle class="g1" r="7" style="--a:286px,122px;--b:317px,153px"/><circle class="g1" r="7" style="--a:302px,179px;--b:326px,193px"/><circle class="g1" r="7" style="--a:308px,159px;--b:329px,175px"/><circle class="g1" r="7" style="--a:322px,152px;--b:338px,165px"/><circle class="g1" r="7" style="--a:333px,205px;--b:344px,204px"/><circle class="g1" r="7" style="--a:340px,153px;--b:348px,159px"/><circle class="g1" r="7" style="--a:353px,149px;--b:356px,152px"/><circle class="g1" r="7" style="--a:365px,144px;--b:363px,143px"/><circle class="g1" r="7" style="--a:373px,153px;--b:368px,148px"/><circle class="g1" r="7" style="--a:392px,148px;--b:379px,137px"/><circle class="g1" r="7" style="--a:396px,141px;--b:381px,130px"/><circle class="g1" r="7" style="--a:416px,161px;--b:393px,140px"/><circle class="g1" r="7" style="--a:419px,103px;--b:394px,92px"/><circle class="g1" r="7" style="--a:439px,139px;--b:407px,114px"/><circle class="g1" r="7" style="--a:450px,140px;--b:413px,111px"/><circle class="g1" r="7" style="--a:457px,108px;--b:417px,83px"/><circle class="g1" r="7" style="--a:468px,170px;--b:423px,129px"/><circle class="g1" r="7" style="--a:477px,75px;--b:429px,50px"/><circle class="g1" r="7" style="--a:489px,118px;--b:436px,80px"/><circle class="g1" r="7" style="--a:504px,131px;--b:445px,85px"/><circle class="g2" r="7" style="--a:322px,200px;--b:516px,175px"/><circle class="g2" r="7" style="--a:331px,202px;--b:522px,177px"/><circle class="g2" r="7" style="--a:342px,139px;--b:528px,90px"/><circle class="g2" r="7" style="--a:358px,171px;--b:537px,133px"/><circle class="g2" r="7" style="--a:367px,167px;--b:543px,127px"/><circle class="g2" r="7" style="--a:373px,169px;--b:546px,130px"/><circle class="g2" r="7" style="--a:395px,204px;--b:559px,176px"/><circle class="g2" r="7" style="--a:405px,141px;--b:565px,89px"/><circle class="g2" r="7" style="--a:412px,183px;--b:569px,146px"/><circle class="g2" r="7" style="--a:426px,198px;--b:577px,167px"/><circle class="g2" r="7" style="--a:431px,207px;--b:580px,178px"/><circle class="g2" r="7" style="--a:444px,197px;--b:588px,164px"/><circle class="g2" r="7" style="--a:457px,189px;--b:596px,152px"/><circle class="g2" r="7" style="--a:467px,188px;--b:601px,150px"/><circle class="g2" r="7" style="--a:478px,183px;--b:607px,142px"/><circle class="g2" r="7" style="--a:498px,190px;--b:619px,150px"/><circle class="g2" r="7" style="--a:507px,196px;--b:624px,159px"/><circle class="g2" r="7" style="--a:515px,200px;--b:629px,163px"/><circle class="g2" r="7" style="--a:527px,219px;--b:636px,189px"/><circle class="g2" r="7" style="--a:546px,216px;--b:647px,185px"/><circle class="g2" r="7" style="--a:551px,170px;--b:651px,120px"/><circle class="g2" r="7" style="--a:558px,181px;--b:655px,135px"/><circle class="g2" r="7" style="--a:573px,174px;--b:663px,125px"/><circle class="g2" r="7" style="--a:582px,227px;--b:669px,197px"/><circle class="g2" r="7" style="--a:592px,208px;--b:675px,170px"/><circle class="g2" r="7" style="--a:605px,167px;--b:682px,112px"/>
+        </svg>
+        <p class="ages"><span>Younger</span><span>Middle</span><span>Older</span></p>
+        <figcaption><span class="t-all">Mixed together, age blurs the link between a skin microbe and skin quality.</span><span class="t-split">Within the right age window, the hidden link becomes visible.</span> Across: amount of a microbe. Up: skin quality. Illustration only, not study data.</figcaption>
+      </figure>
+  </section>
+
+  <section id="research">
+    <h2>What I work on</h2>
+    <div class="topics">
+      <article><svg viewBox="0 0 300 150" aria-hidden="true"><path class="s2" d="M0 96C50 82 96 108 150 96S250 82 300 96V150H0Z"/><path class="s1" d="M0 118C60 106 100 128 160 118S260 106 300 118V150H0Z"/><g transform="translate(70 62) rotate(-24)"><rect class="f1" x="-27.0" y="-13" width="54" height="26" rx="13"/><path class="hl" d="M-13.0 -5H11.0"/></g><g transform="translate(140 48) rotate(18)"><rect class="f2" x="-31.0" y="-13" width="62" height="26" rx="13"/><path class="hl" d="M-17.0 -5H15.0"/></g><g transform="translate(212 66) rotate(-8)"><rect class="f1" x="-27.0" y="-13" width="54" height="26" rx="13"/><path class="hl" d="M-13.0 -5H11.0"/></g><g transform="translate(256 34) rotate(40)"><rect class="f3" x="-22.0" y="-13" width="44" height="26" rx="13"/><path class="hl" d="M-8.0 -5H6.0"/></g><circle class="f3" cx="108" cy="24" r="10"/><circle class="f3" cx="124" cy="18" r="10"/><circle class="f1" cx="184" cy="26" r="9"/></svg><h3>Skin microbiome</h3><p>Computational microbiology for precision skin health and cosmetology.</p></article>
+      <article><svg viewBox="0 0 300 150" aria-hidden="true"><path class="ln" d="M62 26C120 26 120 75 176 75"/><rect class="f1" x="24" y="13" width="44" height="26" rx="5"/><path class="ln" d="M62 59C120 59 120 75 176 75"/><rect class="f3" x="24" y="46" width="44" height="26" rx="5"/><path class="ln" d="M62 92C120 92 120 75 176 75"/><rect class="f1" x="24" y="79" width="44" height="26" rx="5"/><path class="ln" d="M62 125C120 125 120 75 176 75"/><rect class="f3" x="24" y="112" width="44" height="26" rx="5"/><path class="arc" d="M178 100A50 50 0 0 1 278 100"/><path class="arc on" d="M178 100A50 50 0 0 1 253 57"/><path class="nd" d="M228 100L250 66"/><circle class="f2" cx="228" cy="100" r="8"/></svg><h3>Cancer immunotherapy response prediction</h3><p>Multi-model analysis to support clinical decisions. I am developing a web tool that brings several prediction models together, with reports that clinicians can interpret.</p></article>
+      <article><svg viewBox="0 0 300 150" aria-hidden="true"><path class="mol" d="M62.0 56.0L84.5 69.0L84.5 95.0L62.0 108.0L39.5 95.0L39.5 69.0ZM107.0 56.0L129.5 69.0L129.5 95.0L107.0 108.0L84.5 95.0L84.5 69.0ZM84.5 17.0L107.0 30.0L107.0 56.0L84.5 69.0L62.0 56.0L62.0 30.0ZM129.500 69L152 56M39.500 95L20 106"/><circle class="f2" cx="156" cy="53" r="9"/><circle class="f1" cx="18" cy="108" r="8"/><circle class="s2" cx="236" cy="75" r="54"/><circle class="s1" cx="236" cy="75" r="36"/><circle class="f2" cx="236" cy="75" r="16"/><path class="ln" d="M168 58L216 70"/></svg><h3>In silico drug indication and toxicity prediction</h3><p>Predicting which diseases a drug could treat, and how toxic it may be.</p></article>
     </div>
   </section>
 
   <section id="news">
-    <h2>News <a href="news.html">All news →</a></h2>
+    <h2>Latest news</h2>
     <!-- The four latest items. The full list is in news.html; add new items to both. -->
-    <ul>
-      <li><span>Nov 27, 2026</span><p>Received the POSTECHIAN Fellowship (progressiveness), for early-stage Ph.D. candidates.</p></li>
-      <li><span>Nov 23, 2026</span><p>Presented a poster on age-adjusted machine learning and facial skin microbes at 2026 POSTECH BIO NIGHT.</p></li>
-      <li><span>Nov 19, 2026</span><p>Gave an oral presentation on age-adjusted machine learning and the skin microbiome at <a href="https://giw2026.ksbi.or.kr/">BIOINFO/GIW ISCB-Asia 2026</a>. <a href="giw2026-slides.pdf">Slides</a></p></li>
-      <li><span>Sep 22, 2026</span><p>Published an essay in LABZINE, “Parallel Theories of Two Worlds: The Laboratory and the Performance Stage”.</p></li>
-    </ul>
+    <ol class="line">
+      <li class="award"><p class="meta"><b>Award</b> Nov 27, 2026</p><p>Received the POSTECHIAN Fellowship (progressiveness), for early-stage Ph.D. candidates.</p></li>
+      <li class="talk"><p class="meta"><b>Talk</b> Nov 23, 2026</p><p>Presented a poster on age-adjusted machine learning and facial skin microbes at 2026 POSTECH BIO NIGHT.</p></li>
+      <li class="talk"><p class="meta"><b>Talk</b> Nov 19, 2026</p><p>Gave an oral presentation on age-adjusted machine learning and the skin microbiome at <a href="https://giw2026.ksbi.or.kr/">BIOINFO/GIW ISCB-Asia 2026</a>. <a href="giw2026-slides.pdf">Slides</a></p></li>
+      <li class="essay"><p class="meta"><b>Essay</b> Sep 22, 2026</p><p>Published an essay in LABZINE, “Parallel Theories of Two Worlds: The Laboratory and the Performance Stage”.</p></li>
+    </ol>
+    <p class="more"><a href="news.html">All news →</a></p>
   </section>
 
   <section id="publications">
     <h2>Publications</h2>
-    <!-- Newest first. Copy one <li> to add a paper. Your own name goes in <strong>. -->
-    <ul>
+    <ul class="pubs">
       <li>
-        <span>Aug 20, 2026</span>
-        <div>
-          <p class="who"><strong>Sangbeen Park*</strong>, Hye-Been Kim*, Hyunsoo Ahn*, Geunyeong Lee, Woomin Song, Misun Kim, Eunjin Park, Byung Sun Yu, Miyang Han, Seyoung Mun, Dong-Geol Lee, Chun Ho Park, Seunghyun Kang, HyungWoo Jo, Sanguk Kim</p>
-          <p class="note">* Equal contribution</p>
-          <h3>Age-adjusted machine learning identifies facial skin microbes associated with skin quality among Korean women</h3>
-          <p class="where"><i>mSystems</i>, 11(9): e00840-26</p>
-          <p class="links"><a href="https://journals.asm.org/doi/full/10.1128/msystems.00840-26">Paper</a></p>
-        </div>
+        <h3><a href="https://journals.asm.org/doi/full/10.1128/msystems.00840-26">Age-adjusted machine learning identifies facial skin microbes associated with skin quality among Korean women</a></h3>
+        <p class="meta"><i>mSystems</i>, 11(9): e00840-26 · Aug 20, 2026</p>
+        <p class="who"><strong>Sangbeen Park*</strong>, Hye-Been Kim*, Hyunsoo Ahn*, Geunyeong Lee, Woomin Song, Misun Kim, Eunjin Park, Byung Sun Yu, Miyang Han, Seyoung Mun, Dong-Geol Lee, Chun Ho Park, Seunghyun Kang, HyungWoo Jo, Sanguk Kim <span>(* equal contribution)</span></p>
       </li>
       <li>
-        <span>Jun 12, 2024</span>
-        <div>
-          <p class="who">Yeonsong Choi*, Seung Ah Choi*, Eun Jung Koh*, Ilsun Yun, Suhyun Park, Sungwon Jeon, Yeonkyung Kim, <strong>Sangbeen Park</strong>, Donggeon Woo, Ji Hoon Phi, Sung-Hye Park, Dong-Seok Kim, Se Hoon Kim, Jung Won Choi, Ji Won Lee, Tae-Young Jung, Jong Bhak, Semin Lee, Seung-Ki Kim</p>
-          <p class="note">* Equal contribution</p>
-          <h3>Comprehensive multiomics analysis reveals distinct differences between pediatric choroid plexus papilloma and carcinoma</h3>
-          <p class="where"><i>Acta Neuropathologica Communications</i></p>
-          <p class="links"><a href="https://link.springer.com/article/10.1186/s40478-024-01814-y">Paper</a></p>
-        </div>
+        <h3><a href="https://link.springer.com/article/10.1186/s40478-024-01814-y">Comprehensive multiomics analysis reveals distinct differences between pediatric choroid plexus papilloma and carcinoma</a></h3>
+        <p class="meta"><i>Acta Neuropathologica Communications</i> · Jun 12, 2024</p>
+        <p class="who">Yeonsong Choi*, Seung Ah Choi*, Eun Jung Koh*, Ilsun Yun, Suhyun Park, Sungwon Jeon, Yeonkyung Kim, <strong>Sangbeen Park</strong>, Donggeon Woo, Ji Hoon Phi, Sung-Hye Park, Dong-Seok Kim, Se Hoon Kim, Jung Won Choi, Ji Won Lee, Tae-Young Jung, Jong Bhak, Semin Lee, Seung-Ki Kim <span>(* equal contribution)</span></p>
       </li>
     </ul>
-  </section>
-
-  <section id="presentations">
-    <h2>Presentations</h2>
-    <!-- To add a talk with a photo, copy one <article>. -->
-    <article>
-      <a href="giw2026.jpg"><img src="giw2026.jpg" width="1600" height="900" alt="Sangbeen Park speaking on stage beside the BIOINFO/GIW ISCB-Asia 2026 banner"></a>
-      <div>
-        <p class="where">Nov 19, 2026</p>
-        <h3><a href="https://giw2026.ksbi.or.kr/">BIOINFO/GIW ISCB-Asia 2026</a></h3>
-        <p>Age-adjusted machine learning identifies facial skin microbes associated with skin quality among Korean women</p>
-        <p class="where">Oral · Yonsei University, Seoul</p>
-        <p class="links"><a href="giw2026-slides.pdf">Slides (PDF)</a><a href="giw2026.jpg">Photo</a></p>
-      </div>
-    </article>
-    <ul>
-      <li><span>Nov 23, 2026</span><p><b>POSTECH BIO NIGHT</b><br>Poster on age-adjusted machine learning and facial skin microbes</p></li>
-      <li><span>Aug 21, 2026</span><p><b>POSTECH <a href="https://threeminutethesis.uq.edu.au">3MT (Three Minute Thesis)</a> Competition</b><br>“Cutting Through the Noise of Age”</p></li>
-      <li><span>Aug 12, 2026</span><p><b>APEC STEM Youth Researcher Forum</b><br>Invited presenter, Lab Introduction Program, POSTECH</p></li>
-    </ul>
-  </section>
-
-  <section id="writing">
-    <h2>Writing</h2>
-    <ul>
-      <li><span>Sep 22, 2026</span><p><b>Parallel Theories of Two Worlds: The Laboratory and the Performance Stage</b><br>Featured essay in LABZINE</p></li>
-    </ul>
-  </section>
-
-  <section id="contact">
-    <h2>Contact</h2>
-    <p>Questions about my research and ideas for collaboration are welcome.</p>
-    <div class="cards">
-      <a href="mailto:parksb0518@postech.ac.kr"><span>Email</span>parksb0518@postech.ac.kr</a>
-      <a href="https://github.com/parksb0518"><span>GitHub</span>github.com/parksb0518</a>
-      <a href="https://www.linkedin.com/in/sangbeen-park-8ba501316/"><span>LinkedIn</span>linkedin.com/in/sangbeen-park-8ba501316</a>
-      <a href="CV.pdf"><span>CV</span>Download PDF</a>
-    </div>
   </section>
 </main>
-
-<footer><p>© 2026 Sangbeen Park</p></footer>
+<script src="site.js?v=30d522f5"></script>
 </body>
 </html>

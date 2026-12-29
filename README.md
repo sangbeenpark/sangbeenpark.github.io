@@ -1,11 +1,24 @@
 # sangbeenpark.github.io
 
-https://sangbeenpark.github.io/ 의 소스입니다. 빌드 과정이 없는 정적 사이트(static site)입니다.
+Personal academic homepage. Plain HTML, CSS and a small script; no build step.
+GitHub Pages serves the root of `main`, usually within a minute of a push.
 
-- 내용 수정: 첫 화면은 `index.html`, 이력은 `vitae.html`
-- 항목 추가: News, Publications 등은 `<li>` 한 덩어리를 복사하여 맨 위에 붙입니다.
-- 발표 추가: `index.html`의 Presentations에서 `<article>` 한 덩어리를 복사합니다.
-- 소식 추가: `news.html`에 추가하고, `index.html`의 최근 4개도 함께 바꿉니다.
-- 사진 교체: `photo.jpg` (4:5 비율)
-- 색상과 글꼴: `style.css` 상단
-- `style.css`를 수정하면 각 HTML의 `style.css?v=...` 값도 바꿉니다. 그래야 방문자에게 새 디자인이 바로 보입니다.
+| File | Content |
+| --- | --- |
+| `index.html` | About, research, four latest news items, publications |
+| `news.html` | Full news list, newest first |
+| `presentations.html` | Talks and posters, with slides, video and poster |
+| `writing.html` | Essay pages and PDF |
+| `vitae.html` | Abbreviated CV |
+| `contact.html` | Contact details |
+| `style.css`, `site.js` | Styles; schematic switch and page viewer |
+
+## Editing
+
+- News: add an item to the top of `news.html`, and keep the four latest in `index.html`.
+- CV: replace `CV.pdf` (same file name) and update `vitae.html`.
+- The profile panel and menu are repeated in every HTML file; change all six together.
+- Page viewer: a link with `data-pages="a.jpg b.jpg"` opens those pictures in the page. Its `href` is the PDF used when scripts are off.
+- After changing `style.css` or `site.js`, change the `?v=` value in every HTML file so that browsers load the new version.
+
+Everything in this repository is public. Remove phone numbers, unpublished results and personal data before adding a file.
