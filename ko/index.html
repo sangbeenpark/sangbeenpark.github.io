@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>박상빈 | Sangbeen Park</title>
+<meta name="description" content="POSTECH 생명과학과 석박통합과정 박상빈의 홈페이지입니다. 관심 분야는 피부 건강을 위한 계산 미생물학, 항암 면역치료 반응 예측, in silico 약물 적응증 및 독성 예측입니다.">
+<link rel="alternate" hreflang="en" href="https://sangbeenpark.github.io/">
+<link rel="alternate" hreflang="ko" href="https://sangbeenpark.github.io/ko/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400..800&display=swap">
+<link rel="stylesheet" href="../style.css?v=2889cbc9">
+</head>
+<body>
+<header>
+  <a class="face" href="index.html"><img src="../photo.jpg" width="800" height="1000" alt="박상빈 프로필 사진"></a>
+  <div class="id">
+    <h1 class="name"><a href="index.html">박상빈 <span>Sangbeen Park</span></a></h1>
+    <p>POSTECH 생명과학과 석박통합과정</p>
+    <p class="lang"><a href="index.html" lang="ko" aria-label="한국어" aria-current="true">Kor</a><a href="../index.html" lang="en" aria-label="English">Eng</a></p>
+  </div>
+  <nav aria-label="주 메뉴">
+      <a href="#research">연구</a>
+      <a href="news.html">소식</a>
+      <a href="#publications">논문</a>
+      <a href="presentations.html">발표</a>
+      <a href="writing.html">글</a>
+      <a href="vitae.html">이력</a>
+      <a href="contact.html">연락처</a>
+  </nav>
+  <p class="out"><a href="https://scholar.google.com/citations?user=duagFVAAAAAJ">Google Scholar</a><a href="https://www.linkedin.com/in/sangbeen-park-8ba501316/">LinkedIn</a><a href="https://github.com/parksb0518">GitHub</a><a href="../CV.pdf">CV (PDF)</a></p>
+</header>
+
+<main>
+  <section class="hero" id="about">
+    <div>
+      <h2>소개</h2>
+      <p>포항 POSTECH의 <a href="https://sbi.postech.ac.kr/">구조생물정보학 연구실(Structural Bioinformatics Lab)</a>에서 김상욱 교수님의 지도를 받고 있는 대학원생입니다. 대규모 인체 코호트에 숨어 있는 생물학적 신호를 찾아내기 위해, 교란 요인(confounder)을 고려하는 기계학습 방법을 설계합니다.</p>
+      <p>제1저자로 참여한 논문에서는 나이를 보정한 기계학습(age-adjusted machine learning)으로 한국 여성의 피부 상태와 관련된 얼굴 피부 미생물을 찾아냈습니다. <a href="https://journals.asm.org/doi/full/10.1128/msystems.00840-26"><i>mSystems</i>에서 논문 보기</a></p>
+    </div>
+      <figure class="study" data-view="split">
+        <h3>나이라는 잡음을 걷어 내다</h3>
+        <div class="switch" role="group" aria-label="보기 선택">
+          <button type="button" id="view-all" data-to="all" aria-pressed="false">모든 나이 함께</button>
+          <button type="button" id="view-split" data-to="split" aria-pressed="true">나이 보정 후</button>
+        </div>
+        <svg viewBox="0 0 720 300" role="img" aria-label="도식. 모든 나이를 함께 보면 점들이 뚜렷한 모양 없이 흩어져 있고, 나이 구간으로 나누면 한 구간에서 미생물과 피부 상태의 관계가 뚜렷하게 나타납니다.">
+          <path class="div" d="M240 10V290M480 10V290"/><path class="all" d="M110 150H610"/><path class="fit g0" d="M28 172L212 128"/><path class="fit g1" d="M268 236L452 64"/><path class="fit g2" d="M508 177L692 123"/><circle class="g0" r="7" style="--a:109px,144px;--b:34px,202px"/><circle class="g0" r="7" style="--a:117px,152px;--b:39px,213px"/><circle class="g0" r="7" style="--a:134px,114px;--b:49px,159px"/><circle class="g0" r="7" style="--a:145px,126px;--b:56px,175px"/><circle class="g0" r="7" style="--a:152px,110px;--b:59px,153px"/><circle class="g0" r="7" style="--a:164px,122px;--b:66px,169px"/><circle class="g0" r="7" style="--a:179px,124px;--b:75px,170px"/><circle class="g0" r="7" style="--a:188px,105px;--b:81px,143px"/><circle class="g0" r="7" style="--a:205px,148px;--b:90px,202px"/><circle class="g0" r="7" style="--a:213px,104px;--b:96px,141px"/><circle class="g0" r="7" style="--a:232px,163px;--b:106px,222px"/><circle class="g0" r="7" style="--a:235px,128px;--b:108px,173px"/><circle class="g0" r="7" style="--a:245px,129px;--b:114px,174px"/><circle class="g0" r="7" style="--a:264px,126px;--b:126px,169px"/><circle class="g0" r="7" style="--a:269px,79px;--b:128px,103px"/><circle class="g0" r="7" style="--a:282px,92px;--b:136px,121px"/><circle class="g0" r="7" style="--a:296px,118px;--b:144px,156px"/><circle class="g0" r="7" style="--a:304px,112px;--b:148px,148px"/><circle class="g0" r="7" style="--a:321px,87px;--b:158px,112px"/><circle class="g0" r="7" style="--a:331px,117px;--b:165px,153px"/><circle class="g0" r="7" style="--a:341px,92px;--b:170px,118px"/><circle class="g0" r="7" style="--a:355px,149px;--b:179px,196px"/><circle class="g0" r="7" style="--a:362px,76px;--b:183px,95px"/><circle class="g0" r="7" style="--a:380px,89px;--b:194px,112px"/><circle class="g0" r="7" style="--a:390px,85px;--b:199px,106px"/><circle class="g0" r="7" style="--a:395px,173px;--b:202px,227px"/><circle class="g1" r="7" style="--a:215px,189px;--b:275px,231px"/><circle class="g1" r="7" style="--a:227px,170px;--b:282px,212px"/><circle class="g1" r="7" style="--a:234px,162px;--b:286px,203px"/><circle class="g1" r="7" style="--a:251px,140px;--b:296px,180px"/><circle class="g1" r="7" style="--a:266px,159px;--b:305px,190px"/><circle class="g1" r="7" style="--a:275px,210px;--b:310px,227px"/><circle class="g1" r="7" style="--a:286px,122px;--b:317px,153px"/><circle class="g1" r="7" style="--a:302px,179px;--b:326px,193px"/><circle class="g1" r="7" style="--a:308px,159px;--b:329px,175px"/><circle class="g1" r="7" style="--a:322px,152px;--b:338px,165px"/><circle class="g1" r="7" style="--a:333px,205px;--b:344px,204px"/><circle class="g1" r="7" style="--a:340px,153px;--b:348px,159px"/><circle class="g1" r="7" style="--a:353px,149px;--b:356px,152px"/><circle class="g1" r="7" style="--a:365px,144px;--b:363px,143px"/><circle class="g1" r="7" style="--a:373px,153px;--b:368px,148px"/><circle class="g1" r="7" style="--a:392px,148px;--b:379px,137px"/><circle class="g1" r="7" style="--a:396px,141px;--b:381px,130px"/><circle class="g1" r="7" style="--a:416px,161px;--b:393px,140px"/><circle class="g1" r="7" style="--a:419px,103px;--b:394px,92px"/><circle class="g1" r="7" style="--a:439px,139px;--b:407px,114px"/><circle class="g1" r="7" style="--a:450px,140px;--b:413px,111px"/><circle class="g1" r="7" style="--a:457px,108px;--b:417px,83px"/><circle class="g1" r="7" style="--a:468px,170px;--b:423px,129px"/><circle class="g1" r="7" style="--a:477px,75px;--b:429px,50px"/><circle class="g1" r="7" style="--a:489px,118px;--b:436px,80px"/><circle class="g1" r="7" style="--a:504px,131px;--b:445px,85px"/><circle class="g2" r="7" style="--a:322px,200px;--b:516px,175px"/><circle class="g2" r="7" style="--a:331px,202px;--b:522px,177px"/><circle class="g2" r="7" style="--a:342px,139px;--b:528px,90px"/><circle class="g2" r="7" style="--a:358px,171px;--b:537px,133px"/><circle class="g2" r="7" style="--a:367px,167px;--b:543px,127px"/><circle class="g2" r="7" style="--a:373px,169px;--b:546px,130px"/><circle class="g2" r="7" style="--a:395px,204px;--b:559px,176px"/><circle class="g2" r="7" style="--a:405px,141px;--b:565px,89px"/><circle class="g2" r="7" style="--a:412px,183px;--b:569px,146px"/><circle class="g2" r="7" style="--a:426px,198px;--b:577px,167px"/><circle class="g2" r="7" style="--a:431px,207px;--b:580px,178px"/><circle class="g2" r="7" style="--a:444px,197px;--b:588px,164px"/><circle class="g2" r="7" style="--a:457px,189px;--b:596px,152px"/><circle class="g2" r="7" style="--a:467px,188px;--b:601px,150px"/><circle class="g2" r="7" style="--a:478px,183px;--b:607px,142px"/><circle class="g2" r="7" style="--a:498px,190px;--b:619px,150px"/><circle class="g2" r="7" style="--a:507px,196px;--b:624px,159px"/><circle class="g2" r="7" style="--a:515px,200px;--b:629px,163px"/><circle class="g2" r="7" style="--a:527px,219px;--b:636px,189px"/><circle class="g2" r="7" style="--a:546px,216px;--b:647px,185px"/><circle class="g2" r="7" style="--a:551px,170px;--b:651px,120px"/><circle class="g2" r="7" style="--a:558px,181px;--b:655px,135px"/><circle class="g2" r="7" style="--a:573px,174px;--b:663px,125px"/><circle class="g2" r="7" style="--a:582px,227px;--b:669px,197px"/><circle class="g2" r="7" style="--a:592px,208px;--b:675px,170px"/><circle class="g2" r="7" style="--a:605px,167px;--b:682px,112px"/>
+        </svg>
+        <p class="ages"><span>젊은 층</span><span>중년층</span><span>노년층</span></p>
+        <figcaption><span class="t-all">모든 나이를 섞어 보면 피부 미생물과 피부 상태의 관계가 흐려집니다.</span><span class="t-split">알맞은 나이 구간에서는 숨어 있던 관계가 드러납니다.</span> 가로축은 미생물의 양, 세로축은 피부 상태입니다. 이해를 돕기 위한 그림이며 실제 연구 데이터가 아닙니다.</figcaption>
+      </figure>
+  </section>
+
+  <section id="research">
+    <h2>연구 분야</h2>
+    <div class="topics">
+      <article><svg viewBox="0 0 300 150" aria-hidden="true"><path class="s2" d="M0 96C50 82 96 108 150 96S250 82 300 96V150H0Z"/><path class="s1" d="M0 118C60 106 100 128 160 118S260 106 300 118V150H0Z"/><g transform="translate(70 62) rotate(-24)"><rect class="f1" x="-27.0" y="-13" width="54" height="26" rx="13"/><path class="hl" d="M-13.0 -5H11.0"/></g><g transform="translate(140 48) rotate(18)"><rect class="f2" x="-31.0" y="-13" width="62" height="26" rx="13"/><path class="hl" d="M-17.0 -5H15.0"/></g><g transform="translate(212 66) rotate(-8)"><rect class="f1" x="-27.0" y="-13" width="54" height="26" rx="13"/><path class="hl" d="M-13.0 -5H11.0"/></g><g transform="translate(256 34) rotate(40)"><rect class="f3" x="-22.0" y="-13" width="44" height="26" rx="13"/><path class="hl" d="M-8.0 -5H6.0"/></g><circle class="f3" cx="108" cy="24" r="10"/><circle class="f3" cx="124" cy="18" r="10"/><circle class="f1" cx="184" cy="26" r="9"/></svg><h3>피부 마이크로바이옴</h3><p>정밀 피부 건강과 화장품 연구를 위한 계산 미생물학을 연구합니다.</p></article>
+      <article><svg viewBox="0 0 300 150" aria-hidden="true"><path class="ln" d="M62 26C120 26 120 75 176 75"/><rect class="f1" x="24" y="13" width="44" height="26" rx="5"/><path class="ln" d="M62 59C120 59 120 75 176 75"/><rect class="f3" x="24" y="46" width="44" height="26" rx="5"/><path class="ln" d="M62 92C120 92 120 75 176 75"/><rect class="f1" x="24" y="79" width="44" height="26" rx="5"/><path class="ln" d="M62 125C120 125 120 75 176 75"/><rect class="f3" x="24" y="112" width="44" height="26" rx="5"/><path class="arc" d="M178 100A50 50 0 0 1 278 100"/><path class="arc on" d="M178 100A50 50 0 0 1 253 57"/><path class="nd" d="M228 100L250 66"/><circle class="f2" cx="228" cy="100" r="8"/></svg><h3>항암 면역치료 반응 예측</h3><p>임상 의사결정을 돕기 위한 다중 모델 분석입니다. 여러 예측 모델을 한데 모으고, 임상의가 해석할 수 있는 보고서를 제공하는 웹 도구를 개발하고 있습니다.</p></article>
+      <article><svg viewBox="0 0 300 150" aria-hidden="true"><path class="mol" d="M62.0 56.0L84.5 69.0L84.5 95.0L62.0 108.0L39.5 95.0L39.5 69.0ZM107.0 56.0L129.5 69.0L129.5 95.0L107.0 108.0L84.5 95.0L84.5 69.0ZM84.5 17.0L107.0 30.0L107.0 56.0L84.5 69.0L62.0 56.0L62.0 30.0ZM129.500 69L152 56M39.500 95L20 106"/><circle class="f2" cx="156" cy="53" r="9"/><circle class="f1" cx="18" cy="108" r="8"/><circle class="s2" cx="236" cy="75" r="54"/><circle class="s1" cx="236" cy="75" r="36"/><circle class="f2" cx="236" cy="75" r="16"/><path class="ln" d="M168 58L216 70"/></svg><h3>In silico 약물 적응증 및 독성 예측</h3><p>약물이 어떤 질환에 효과가 있을지, 독성은 어느 정도일지 예측합니다.</p></article>
+    </div>
+  </section>
+
+  <section id="news">
+    <h2>최근 소식</h2>
+    <!-- The four latest items. The full list is in news.html; add new items to both. -->
+    <ol class="line">
+      <li class="award"><p class="meta"><b>수상</b> 2026년 11월 27일</p><p>박사과정 초기 대학원생을 위한 POSTECHIAN Fellowship (progressiveness)에 선정되었습니다.</p></li>
+      <li class="talk"><p class="meta"><b>발표</b> 2026년 11월 23일</p><p>2026 POSTECH BIO NIGHT(바이오인의 밤)에서 나이를 보정한 기계학습과 얼굴 피부 미생물에 관한 포스터를 발표했습니다.</p></li>
+      <li class="talk"><p class="meta"><b>발표</b> 2026년 11월 19일</p><p><a href="https://giw2026.ksbi.or.kr/">BIOINFO/GIW ISCB-Asia 2026</a>에서 나이를 보정한 기계학습과 피부 마이크로바이옴에 관해 구두 발표를 했습니다. <a href="../giw2026-slides.pdf">슬라이드</a></p></li>
+      <li class="essay"><p class="meta"><b>글</b> 2026년 9월 22일</p><p>LABZINE에 에세이 “실험실과 무대 위, 두 세계의 평행이론”을 실었습니다.</p></li>
+    </ol>
+    <p class="more"><a href="news.html">전체 소식 →</a></p>
+  </section>
+
+  <section id="publications">
+    <h2>논문</h2>
+    <ul class="pubs">
+      <li>
+        <h3><a href="https://journals.asm.org/doi/full/10.1128/msystems.00840-26">Age-adjusted machine learning identifies facial skin microbes associated with skin quality among Korean women</a></h3>
+        <p class="meta"><i>mSystems</i>, 11(9): e00840-26 · 2026년 8월 20일</p>
+        <p class="who"><strong>Sangbeen Park†</strong>, Hye-Been Kim†, Hyunsoo Ahn†, Geunyeong Lee, Woomin Song, Misun Kim, Eunjin Park, Byung Sun Yu, Miyang Han, Seyoung Mun, Dong-Geol Lee, Chun Ho Park, Seunghyun Kang*, HyungWoo Jo*, Sanguk Kim* <span>(† 공동 제1저자, * 교신저자)</span></p>
+      </li>
+      <li>
+        <h3><a href="https://link.springer.com/article/10.1186/s40478-024-01814-y">Comprehensive multiomics analysis reveals distinct differences between pediatric choroid plexus papilloma and carcinoma</a></h3>
+        <p class="meta"><i>Acta Neuropathologica Communications</i> · 2024년 6월 12일</p>
+        <p class="who">Yeonsong Choi†, Seung Ah Choi†, Eun Jung Koh†, Ilsun Yun†, Suhyun Park, Sungwon Jeon, Yeonkyung Kim, <strong>Sangbeen Park</strong>, Donggeon Woo, Ji Hoon Phi, Sung-Hye Park, Dong-Seok Kim, Se Hoon Kim, Jung Won Choi, Ji Won Lee, Tae-Young Jung, Jong Bhak, Semin Lee*, Seung-Ki Kim* <span>(† 공동 제1저자, * 교신저자)</span></p>
+      </li>
+    </ul>
+  </section>
+</main>
+<script src="../site.js?v=2889cbc9"></script>
+</body>
+</html>

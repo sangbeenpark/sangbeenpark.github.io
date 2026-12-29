@@ -13,8 +13,9 @@
 // Opens links that have data-pages (essay, slides, poster) as pictures in the page.
 // Without this script the same links open the PDF.
 if (window.HTMLDialogElement) {
+  const ko = document.documentElement.lang === 'ko';
   const box = document.createElement('dialog');
-  box.innerHTML = '<div class="bar"><b></b><span class="hint">Select a page to enlarge it</span><a>PDF</a><button type="button">Close</button></div><div class="sheet" tabindex="0"></div>';
+  box.innerHTML = '<div class="bar"><b></b><span class="hint">' + (ko ? '지면을 누르면 확대됩니다' : 'Select a page to enlarge it') + '</span><a>PDF</a><button type="button">' + (ko ? '닫기' : 'Close') + '</button></div><div class="sheet" tabindex="0"></div>';
   document.body.append(box);
   const sheet = box.querySelector('.sheet');
   document.querySelectorAll('a[data-pages]').forEach(a => a.addEventListener('click', e => {
@@ -27,7 +28,7 @@ if (window.HTMLDialogElement) {
     sheet.replaceChildren(...a.dataset.pages.split(' ').map((src, i) => {
       const img = new Image();
       img.src = src;
-      img.alt = a.dataset.title + ', page ' + (i + 1);
+      img.alt = a.dataset.title + (ko ? ', ' + (i + 1) + '쪽' : ', page ' + (i + 1));
       return img;
     }));
     box.showModal();

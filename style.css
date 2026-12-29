@@ -16,6 +16,8 @@
 
 * { box-sizing: border-box; min-width: 0; }
 html { scroll-behavior: smooth; }
+/* Korean pages: break lines between words only. */
+:lang(ko) body { word-break: keep-all; overflow-wrap: break-word; }
 [hidden] { display: none !important; }
 body {
   margin: 0; background: var(--bg); color: var(--ink); overflow-x: clip;
@@ -35,7 +37,12 @@ header a { color: #fff; }
 .id { padding: 20px 26px 0; }
 .name { font-size: 29px; line-height: 1.1; font-weight: 800; letter-spacing: -.02em; margin-bottom: 8px; }
 .name a { text-decoration: none; }
-.id p:last-child { font-size: 15px; line-height: 1.45; color: #d5e4dc; }
+.id p:not(.name) { font-size: 15px; line-height: 1.45; color: #d5e4dc; }
+.id .lang { display: inline-flex; margin-top: 12px; padding: 3px; border-radius: 99px; background: #0f2c21; }
+.lang a { min-width: 52px; padding: 5px 12px; border-radius: 99px; text-align: center; text-decoration: none; font-size: 14px; font-weight: 600; }
+.lang a:hover { background: #2a5845; }
+.lang a[aria-current] { background: #e3d5c5; color: #1c4334; }
+.name span { font-size: 17px; font-weight: 600; letter-spacing: 0; white-space: nowrap; }
 nav { padding: 18px 14px; display: grid; }
 nav a { text-decoration: none; font-weight: 600; padding: 6px 12px; border-radius: 6px; }
 nav a:hover { background: #2a5845; }
