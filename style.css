@@ -18,12 +18,9 @@ body {
 }
 h1, h2, h3, p, ul, figure { margin: 0; padding: 0; }
 ul { list-style: none; }
-img, svg { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
+img { display: block; width: 100%; height: auto; border: 1px solid var(--line); aspect-ratio: 4 / 5; object-fit: cover; }
 a { color: var(--accent); text-underline-offset: 3px; }
 a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
-
-/* Yellow highlight = placeholder. Nothing uses it once the page is filled in. */
-mark { background: light-dark(#fff0b3, #4d4314); color: inherit; padding: 1px 4px; border-radius: 3px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
 
 nav, main, footer p { max-width: 860px; margin-inline: auto; padding-inline: 20px; }
 header { border-bottom: 1px solid var(--line); }
@@ -40,13 +37,11 @@ h3 { font: 400 20px/1.35 var(--serif); }
 .links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
 .links a { border: 1px solid var(--line); border-radius: 4px; padding: 5px 12px; font-size: 14px; color: var(--ink); text-decoration: none; }
 .links a[href]:hover { border-color: var(--accent); color: var(--accent); }
-.links a:not([href]) { border: 1px dashed #c79a00; }
 
 .bio { margin-top: 24px; display: flow-root; }
 .bio p { margin-bottom: 18px; }
 .bio p:last-child { margin-bottom: 0; }
 figure { position: relative; float: right; width: 220px; margin: 4px 0 20px 48px; }
-figcaption { position: absolute; inset: auto 0 14px; text-align: center; font-size: 13px; color: #fff; }
 
 li { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 4px 16px; padding-block: 18px; border-top: 1px solid var(--line); }
 li:first-child { border-top: 0; padding-top: 0; }
@@ -55,6 +50,7 @@ li > span { color: var(--soft); font-size: 14px; line-height: 26px; }
 .dates li { grid-template-columns: 112px minmax(0, 1fr); }
 .who, .where { color: var(--soft); font-size: 15px; }
 .who strong { color: var(--ink); font-weight: 600; }
+.note { color: var(--soft); font-size: 13px; margin-bottom: 4px; }
 b { font-weight: 600; }
 #vitae h3 { margin: 30px 0 14px; }
 #vitae h2 + h3 { margin-top: 0; }

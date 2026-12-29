@@ -4,19 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Sangbeen Park</title>
-<meta name="claude:search" content="Draft of a one-page personal academic homepage. It has a short biography with a portrait slot and link buttons, then news, publications, patents, software, vitae and contact. The look is a quiet white page with a serif name and one blue accent, and yellow highlights mark details still to be filled in.">
-<!-- EDIT: one sentence for search results, for example degree, affiliation and research interests -->
-<meta name="description" content="Personal homepage of Sangbeen Park.">
+<meta name="description" content="Sangbeen Park, integrated M.S./Ph.D. student in Life Sciences at POSTECH. Research interests: computational microbiology for skin health, cancer immunotherapy response prediction, and in silico drug indication and toxicity prediction.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,600&family=Noto+Sans+KR:wght@400;600&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<!-- Every <mark> is a placeholder. Replace the text and delete the <mark> tags around it.
-     A link without href is also a placeholder: add href="https://..." to turn it on.
-     Delete any section you do not need, together with its link in <nav>. -->
-
 <header>
   <nav aria-label="Sections">
     <a href="#about">About</a>
@@ -30,31 +24,14 @@
 <main>
   <section id="about">
     <h1>Sangbeen Park</h1>
-    <p class="role"><mark>Degree or position, department, institution</mark></p>
-    <p class="role"><mark>Interest one</mark> · <mark>Interest two</mark> · <mark>Interest three</mark></p>
-    <p class="links"><a>Email</a><a>GitHub</a><a>Google Scholar</a><a>LinkedIn</a><a>CV (PDF)</a></p>
+    <p class="role">Integrated M.S./Ph.D. student in Life Sciences, POSTECH</p>
+    <p class="role">Computational microbiology · Cancer immunotherapy response · In silico drug and toxicity prediction</p>
+    <p class="links"><a href="https://scholar.google.com/citations?user=duagFVAAAAAJ">Google Scholar</a><a href="https://www.linkedin.com/in/sangbeen-park-8ba501316/">LinkedIn</a><a href="https://github.com/sangbeenpark">GitHub</a></p>
     <div class="bio">
-      <!-- PHOTO: save a portrait (4:5, about 800 x 1000 px) as photo.jpg beside this file,
-           then replace the whole <figure> with:
-           <figure><img src="photo.jpg" alt="Portrait of Sangbeen Park"></figure> -->
-      <figure>
-        <svg viewBox="0 0 400 500" role="img" aria-label="Empty portrait slot">
-        <defs>
-          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#c3cad9"/><stop offset="1" stop-color="#e9ecf3"/></linearGradient>
-          <clipPath id="body"><path d="M30 500C36 392 106 344 200 344s164 48 170 156Z"/></clipPath>
-        </defs>
-        <path fill="url(#sky)" d="M0 0h400v500H0z"/>
-        <circle cx="306" cy="128" r="210" fill="#fff" opacity=".22"/>
-        <g clip-path="url(#body)"><path fill="#65708c" d="M0 330h400v170H0z"/><path fill="#4b556f" d="M0 330h176l-36 170H0z"/></g>
-        <path fill="#4b556f" d="M164 290h72v62c0 26-72 26-72 0z"/>
-        <ellipse cx="200" cy="222" rx="76" ry="94" fill="#65708c"/>
-        <path fill="#4b556f" d="M200 128c-42 0-76 42-76 94s34 94 76 94c-30-22-46-56-46-94s16-72 46-94z"/>
-      </svg>
-        <figcaption>Your photo goes here</figcaption>
-      </figure>
-      <p><mark>Who you are: your degree or position, your affiliation, and the research questions that interest you most.</mark></p>
-      <p><mark>What you have done: one or two published projects, your role in them, and what you learned that shapes your current direction.</mark></p>
-      <p><mark>What comes next: the problems you hope to work on, and who you would like to hear from.</mark></p>
+      <figure><img src="photo.jpg" width="800" height="1000" alt="Portrait of Sangbeen Park"></figure>
+      <p>I am a graduate student in Life Sciences at POSTECH in Pohang, Korea, advised by <a href="https://sbi.postech.ac.kr/">Sanguk Kim</a>. I design machine learning methods that account for confounders, so that biological signals hidden in large human cohorts can be found.</p>
+      <p>In my first-author work, published in <i>mSystems</i>, we used age-adjusted machine learning to identify facial skin microbes associated with skin quality among Korean women.</p>
+      <p>My research interests are computational microbiology for precision skin health and cosmetology, multi-model analysis for predicting cancer immunotherapy response and supporting clinical decisions, and in silico prediction of drug indications and toxicity. I studied Biomedical Engineering at UNIST before joining POSTECH.</p>
     </div>
   </section>
 
@@ -62,8 +39,10 @@
     <h2>News</h2>
     <!-- Newest first. Copy one <li> to add an item. -->
     <ul class="dates">
-      <li><span><mark>Month year</mark></span><p><mark>A recent item, such as a paper accepted, a talk or an award.</mark></p></li>
-      <li><span><mark>Month year</mark></span><p><mark>An earlier item.</mark></p></li>
+      <li><span>Nov 2026</span><p>Received the POSTECHIAN Fellowship (progressiveness), for early-stage Ph.D. candidates.</p></li>
+      <li><span>Nov 2026</span><p>Gave an oral presentation on age-adjusted machine learning and the skin microbiome at BIOINFO GIW ISCB-Asia 2026.</p></li>
+      <li><span>Aug 2026</span><p>Received an Excellence Award in the 2026 POSTECH 3MT (Three Minutes Thesis) Competition.</p></li>
+      <li><span>Aug 2026</span><p>Our paper on facial skin microbes and skin quality was published in <a href="https://journals.asm.org/doi/full/10.1128/msystems.00840-26"><i>mSystems</i></a>.</p></li>
     </ul>
   </section>
 
@@ -72,55 +51,36 @@
     <!-- Newest first. Copy one <li> to add a paper. Your own name goes in <strong>. -->
     <ul>
       <li>
-        <span><mark>Year</mark></span>
+        <span>2026</span>
         <div>
-          <p class="who"><strong>Sangbeen Park</strong>, <mark>co-authors in published order</mark></p>
-          <h3><mark>Title of the paper</mark></h3>
-          <p class="where"><mark>Journal or conference, volume, pages, year</mark></p>
-          <p class="links"><a>Paper</a><a>Code</a></p>
+          <p class="who"><strong>Sangbeen Park*</strong>, Hye-Been Kim*, Hyunsoo Ahn*, Geunyeong Lee, Woomin Song, Misun Kim, Eunjin Park, Byung Sun Yu, Miyang Han, Seyoung Mun, Dong-Geol Lee, Chun Ho Park, Seunghyun Kang, HyungWoo Jo, Sanguk Kim</p>
+          <p class="note">* Equal contribution</p>
+          <h3>Age-adjusted machine learning identifies facial skin microbes associated with skin quality among Korean women</h3>
+          <p class="where"><i>mSystems</i>, 11(9): e00840-26</p>
+          <p class="links"><a href="https://journals.asm.org/doi/full/10.1128/msystems.00840-26">Paper</a></p>
         </div>
       </li>
       <li>
-        <span><mark>Year</mark></span>
+        <span>2024</span>
         <div>
-          <p class="who"><mark>First author</mark>, <strong>Sangbeen Park</strong>, <mark>co-authors</mark></p>
-          <h3><mark>Title of another paper</mark></h3>
-          <p class="where"><mark>Journal or conference, volume, pages, year</mark></p>
-          <p class="links"><a>Paper</a><a>PDF</a></p>
+          <p class="who">Yeonsong Choi*, Seung Ah Choi*, Eun Jung Koh*, Ilsun Yun, Suhyun Park, Sungwon Jeon, Yeonkyung Kim, <strong>Sangbeen Park</strong>, Donggeon Woo, Ji Hoon Phi, Sung-Hye Park, Dong-Seok Kim, Se Hoon Kim, Jung Won Choi, Ji Won Lee, Tae-Young Jung, Jong Bhak, Semin Lee, Seung-Ki Kim</p>
+          <p class="note">* Equal contribution</p>
+          <h3>Comprehensive multiomics analysis reveals distinct differences between pediatric choroid plexus papilloma and carcinoma</h3>
+          <p class="where"><i>Acta Neuropathologica Communications</i></p>
+          <p class="links"><a href="https://link.springer.com/article/10.1186/s40478-024-01814-y">Paper</a></p>
         </div>
       </li>
     </ul>
   </section>
 
-  <!-- OPTIONAL: delete this section if you have no patents -->
-  <section id="patents">
-    <h2>Patents</h2>
-    <ul>
-      <li>
-        <span><mark>Year</mark></span>
-        <div>
-          <p class="who">Inventors: <strong>Sangbeen Park</strong>, <mark>co-inventors</mark></p>
-          <h3><mark>Title of the patent</mark></h3>
-          <p class="where"><mark>Registration number and date</mark></p>
-          <p class="links"><a>Patent</a></p>
-        </div>
-      </li>
-    </ul>
-  </section>
-
-  <!-- OPTIONAL: delete this section if you have no software to list -->
-  <section id="software">
-    <h2>Software</h2>
-    <ul>
-      <li>
-        <span><mark>Year</mark></span>
-        <div>
-          <p class="who"><mark>What it does, in one line</mark></p>
-          <h3><mark>Name of the software</mark></h3>
-          <p class="where"><mark>Release or registration details</mark></p>
-          <p class="links"><a>Repository</a></p>
-        </div>
-      </li>
+  <section id="talks">
+    <h2>Talks and writing</h2>
+    <ul class="dates">
+      <li><span>Nov 2026</span><p><b>POSTECH BIO NIGHT</b><br>Poster on age-adjusted machine learning and facial skin microbes</p></li>
+      <li><span>Nov 2026</span><p><b>BIOINFO GIW ISCB-Asia 2026</b><br>Oral presentation on age-adjusted machine learning and facial skin microbes</p></li>
+      <li><span>Sep 2026</span><p><b>Parallel Theories of Two Worlds: The Laboratory and the Performance Stage</b><br>Featured essay in LABZINE</p></li>
+      <li><span>Aug 2026</span><p><b>POSTECH 3MT (Three Minutes Thesis) Competition</b><br>“Cutting Through the Noise of Age”</p></li>
+      <li><span>Aug 2026</span><p><b>APEC STEM Youth Researcher Forum</b><br>Invited presenter, Lab Introduction Program, POSTECH</p></li>
     </ul>
   </section>
 
@@ -128,23 +88,36 @@
     <h2>Vitae</h2>
     <h3>Education</h3>
     <ul class="dates">
-      <li><span><mark>Years</mark></span><p><b><mark>Degree, field</mark></b><br><mark>Institution</mark></p></li>
-      <li><span><mark>Years</mark></span><p><b><mark>Degree, field</mark></b><br><mark>Institution</mark></p></li>
+      <li><span>2024 – present</span><p><b>Integrated M.S./Ph.D. program in Life Sciences</b><br>POSTECH, Pohang</p></li>
+      <li><span>2019 – 2024</span><p><b>Bachelor’s degree in Biomedical Engineering, summa cum laude</b><br>UNIST, Ulsan</p></li>
     </ul>
-    <h3>Experience</h3>
+    <h3>Research experience</h3>
     <ul class="dates">
-      <li><span><mark>Years</mark></span><p><b><mark>Role</mark></b><br><mark>Organisation</mark></p></li>
+      <li><span>Jun – Jul 2023</span><p><b>Summer Undergraduate Research Fellowship, POSTECH</b><br>Transcriptional changes in mouse PBMC during tumor progression, from scRNA-seq</p></li>
+      <li><span>Feb – Jun 2023</span><p><b>Research internship, UNIST</b><br>Multi-omics analysis of choroid plexus tumors</p></li>
     </ul>
-    <h3>Awards</h3>
+    <h3>Fellowship and awards</h3>
     <ul class="dates">
-      <li><span><mark>Years</mark></span><p><b><mark>Award</mark></b><br><mark>Awarding body</mark></p></li>
+      <li><span>2026</span><p><b>POSTECHIAN Fellowship (progressiveness)</b><br>POSTECH</p></li>
+      <li><span>2026</span><p><b>Excellence Award, Human Rights and Gender Equality Contest (essay)</b><br>POSTECH</p></li>
+      <li><span>2026</span><p><b>Excellence Award, 3MT (Three Minutes Thesis) Competition</b><br>POSTECH</p></li>
+      <li><span>2026</span><p><b>Excellence Award, Graduate Student Learning Community: Learning Lab</b><br>POSTECH</p></li>
+      <li><span>2024</span><p><b>Excellence Award, Human Rights and Gender Equality Contest (essay)</b><br>POSTECH</p></li>
+      <li><span>2021, 2023</span><p><b>Dean’s List for Academic Excellence</b><br>UNIST</p></li>
+    </ul>
+    <h3>Leadership, teaching and mentoring</h3>
+    <ul class="dates">
+      <li><span>2025 – present</span><p><b>Team leader, Life Science Research Presentation Group</b><br>POSTECH</p></li>
+      <li><span>2026</span><p><b>Team leader, Graduate Student Learning Community: Learning Lab</b><br>POSTECH</p></li>
+      <li><span>2026</span><p><b>Mentor, Life Science Synapse Program (1st and 2nd)</b><br>POSTECH</p></li>
+      <li><span>2025</span><p><b>Mentor, 2nd Winter Undergraduate Research Fellowship</b></p></li>
+      <li><span>2024 – 2025</span><p><b>Teaching assistant, Biohealth and Artificial Intelligence</b></p></li>
     </ul>
   </section>
 
   <section id="contact">
     <h2>Contact</h2>
-    <p><mark>Public email address</mark></p>
-    <p><mark>Office or laboratory address, if public</mark></p>
+    <p>The best way to reach me is through <a href="https://www.linkedin.com/in/sangbeen-park-8ba501316/">LinkedIn</a>.</p>
   </section>
 </main>
 
