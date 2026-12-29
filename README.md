@@ -1,2 +1,13 @@
-# sangbeenpark.github.io
-Sangbeen Park personal webpage
+# 개인 홈페이지
+
+빌드 과정이 없는 정적 사이트(static site)입니다. `index.html`을 브라우저에서 열면 바로 확인할 수 있습니다.
+
+- 내용 수정: `index.html`에서 노란색으로 표시되는 `<mark>` 부분을 실제 내용으로 바꾸고 `<mark>` 태그를 삭제합니다.
+- 링크 추가: `<a>Paper</a>`를 `<a href="https://...">Paper</a>` 형태로 바꿉니다. 사용하지 않는 링크는 삭제합니다.
+- 항목 추가: 소식과 논문은 `<li>` 한 덩어리를 복사하여 맨 위에 붙입니다.
+- 섹션 삭제: Patents, Software 등 필요 없는 `<section>`은 통째로 삭제합니다.
+- 사진 추가: `photo.jpg`를 같은 폴더에 저장하고 `index.html`의 `PHOTO` 주석을 따릅니다.
+- 색상 변경: `style.css` 상단의 `--accent` 값을 바꿉니다.
+- 배포: 이 파일들을 저장소 최상위 폴더에 올린 뒤 Settings > Pages에서 배포할 branch를 선택합니다.
+
+공개 전 확인: `<mark>`가 남아 있지 않은지, 공개를 원하지 않는 개인정보나 미발표 연구 내용이 없는지 확인합니다.

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sangbeen Park</title>
+<meta name="claude:search" content="Draft of a one-page personal academic homepage. It has a short biography with a portrait slot and link buttons, then news, publications, patents, software, vitae and contact. The look is a quiet white page with a serif name and one blue accent, and yellow highlights mark details still to be filled in.">
+<!-- EDIT: one sentence for search results, for example degree, affiliation and research interests -->
+<meta name="description" content="Personal homepage of Sangbeen Park.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,600&family=Noto+Sans+KR:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Every <mark> is a placeholder. Replace the text and delete the <mark> tags around it.
+     A link without href is also a placeholder: add href="https://..." to turn it on.
+     Delete any section you do not need, together with its link in <nav>. -->
+
+<header>
+  <nav aria-label="Sections">
+    <a href="#about">About</a>
+    <a href="#news">News</a>
+    <a href="#publications">Publications</a>
+    <a href="#vitae">Vitae</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <section id="about">
+    <h1>Sangbeen Park</h1>
+    <p class="role"><mark>Degree or position, department, institution</mark></p>
+    <p class="role"><mark>Interest one</mark> · <mark>Interest two</mark> · <mark>Interest three</mark></p>
+    <p class="links"><a>Email</a><a>GitHub</a><a>Google Scholar</a><a>LinkedIn</a><a>CV (PDF)</a></p>
+    <div class="bio">
+      <!-- PHOTO: save a portrait (4:5, about 800 x 1000 px) as photo.jpg beside this file,
+           then replace the whole <figure> with:
+           <figure><img src="photo.jpg" alt="Portrait of Sangbeen Park"></figure> -->
+      <figure>
+        <svg viewBox="0 0 400 500" role="img" aria-label="Empty portrait slot">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#c3cad9"/><stop offset="1" stop-color="#e9ecf3"/></linearGradient>
+          <clipPath id="body"><path d="M30 500C36 392 106 344 200 344s164 48 170 156Z"/></clipPath>
+        </defs>
+        <path fill="url(#sky)" d="M0 0h400v500H0z"/>
+        <circle cx="306" cy="128" r="210" fill="#fff" opacity=".22"/>
+        <g clip-path="url(#body)"><path fill="#65708c" d="M0 330h400v170H0z"/><path fill="#4b556f" d="M0 330h176l-36 170H0z"/></g>
+        <path fill="#4b556f" d="M164 290h72v62c0 26-72 26-72 0z"/>
+        <ellipse cx="200" cy="222" rx="76" ry="94" fill="#65708c"/>
+        <path fill="#4b556f" d="M200 128c-42 0-76 42-76 94s34 94 76 94c-30-22-46-56-46-94s16-72 46-94z"/>
+      </svg>
+        <figcaption>Your photo goes here</figcaption>
+      </figure>
+      <p><mark>Who you are: your degree or position, your affiliation, and the research questions that interest you most.</mark></p>
+      <p><mark>What you have done: one or two published projects, your role in them, and what you learned that shapes your current direction.</mark></p>
+      <p><mark>What comes next: the problems you hope to work on, and who you would like to hear from.</mark></p>
+    </div>
+  </section>
+
+  <section id="news">
+    <h2>News</h2>
+    <!-- Newest first. Copy one <li> to add an item. -->
+    <ul class="dates">
+      <li><span><mark>Month year</mark></span><p><mark>A recent item, such as a paper accepted, a talk or an award.</mark></p></li>
+      <li><span><mark>Month year</mark></span><p><mark>An earlier item.</mark></p></li>
+    </ul>
+  </section>
+
+  <section id="publications">
+    <h2>Publications</h2>
+    <!-- Newest first. Copy one <li> to add a paper. Your own name goes in <strong>. -->
+    <ul>
+      <li>
+        <span><mark>Year</mark></span>
+        <div>
+          <p class="who"><strong>Sangbeen Park</strong>, <mark>co-authors in published order</mark></p>
+          <h3><mark>Title of the paper</mark></h3>
+          <p class="where"><mark>Journal or conference, volume, pages, year</mark></p>
+          <p class="links"><a>Paper</a><a>Code</a></p>
+        </div>
+      </li>
+      <li>
+        <span><mark>Year</mark></span>
+        <div>
+          <p class="who"><mark>First author</mark>, <strong>Sangbeen Park</strong>, <mark>co-authors</mark></p>
+          <h3><mark>Title of another paper</mark></h3>
+          <p class="where"><mark>Journal or conference, volume, pages, year</mark></p>
+          <p class="links"><a>Paper</a><a>PDF</a></p>
+        </div>
+      </li>
+    </ul>
+  </section>
+
+  <!-- OPTIONAL: delete this section if you have no patents -->
+  <section id="patents">
+    <h2>Patents</h2>
+    <ul>
+      <li>
+        <span><mark>Year</mark></span>
+        <div>
+          <p class="who">Inventors: <strong>Sangbeen Park</strong>, <mark>co-inventors</mark></p>
+          <h3><mark>Title of the patent</mark></h3>
+          <p class="where"><mark>Registration number and date</mark></p>
+          <p class="links"><a>Patent</a></p>
+        </div>
+      </li>
+    </ul>
+  </section>
+
+  <!-- OPTIONAL: delete this section if you have no software to list -->
+  <section id="software">
+    <h2>Software</h2>
+    <ul>
+      <li>
+        <span><mark>Year</mark></span>
+        <div>
+          <p class="who"><mark>What it does, in one line</mark></p>
+          <h3><mark>Name of the software</mark></h3>
+          <p class="where"><mark>Release or registration details</mark></p>
+          <p class="links"><a>Repository</a></p>
+        </div>
+      </li>
+    </ul>
+  </section>
+
+  <section id="vitae">
+    <h2>Vitae</h2>
+    <h3>Education</h3>
+    <ul class="dates">
+      <li><span><mark>Years</mark></span><p><b><mark>Degree, field</mark></b><br><mark>Institution</mark></p></li>
+      <li><span><mark>Years</mark></span><p><b><mark>Degree, field</mark></b><br><mark>Institution</mark></p></li>
+    </ul>
+    <h3>Experience</h3>
+    <ul class="dates">
+      <li><span><mark>Years</mark></span><p><b><mark>Role</mark></b><br><mark>Organisation</mark></p></li>
+    </ul>
+    <h3>Awards</h3>
+    <ul class="dates">
+      <li><span><mark>Years</mark></span><p><b><mark>Award</mark></b><br><mark>Awarding body</mark></p></li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p><mark>Public email address</mark></p>
+    <p><mark>Office or laboratory address, if public</mark></p>
+  </section>
+</main>
+
+<footer><p>© 2026 Sangbeen Park</p></footer>
+</body>
+</html>

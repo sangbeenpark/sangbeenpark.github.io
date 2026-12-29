@@ -1,0 +1,70 @@
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#ffffff, #14161c);
+  --ink: light-dark(#1a1c22, #eceef3);
+  --soft: light-dark(#5d626f, #a7acb9);
+  --line: light-dark(#dcdfe6, #333743);
+  --accent: light-dark(#2340b8, #9db0ff);
+  --serif: "Newsreader", "Noto Serif KR", Georgia, serif;
+}
+:root[data-theme=light] { color-scheme: light; }
+:root[data-theme=dark] { color-scheme: dark; }
+
+* { box-sizing: border-box; min-width: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 16px; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink); overflow-x: clip;
+  font: 16px/1.65 "Hanken Grotesk", "Noto Sans KR", system-ui, sans-serif;
+}
+h1, h2, h3, p, ul, figure { margin: 0; padding: 0; }
+ul { list-style: none; }
+img, svg { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
+a { color: var(--accent); text-underline-offset: 3px; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+/* Yellow highlight = placeholder. Nothing uses it once the page is filled in. */
+mark { background: light-dark(#fff0b3, #4d4314); color: inherit; padding: 1px 4px; border-radius: 3px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+
+nav, main, footer p { max-width: 860px; margin-inline: auto; padding-inline: 20px; }
+header { border-bottom: 1px solid var(--line); }
+nav { display: flex; justify-content: flex-end; gap: 26px; }
+nav a { color: var(--soft); text-decoration: none; font-size: 15px; line-height: 52px; }
+nav a:hover { color: var(--accent); }
+
+main { padding-block: clamp(36px, 6vw, 64px); display: grid; gap: clamp(44px, 6vw, 64px); }
+h1 { font: 600 clamp(40px, 6vw, 52px)/1.1 var(--serif); letter-spacing: -.015em; margin-bottom: 10px; }
+h2 { font: 400 27px/1.2 var(--serif); padding-bottom: 12px; border-bottom: 1px solid var(--line); margin-bottom: 18px; }
+h3 { font: 400 20px/1.35 var(--serif); }
+.role { color: var(--soft); }
+
+.links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.links a { border: 1px solid var(--line); border-radius: 4px; padding: 5px 12px; font-size: 14px; color: var(--ink); text-decoration: none; }
+.links a[href]:hover { border-color: var(--accent); color: var(--accent); }
+.links a:not([href]) { border: 1px dashed #c79a00; }
+
+.bio { margin-top: 24px; display: flow-root; }
+.bio p { margin-bottom: 18px; }
+.bio p:last-child { margin-bottom: 0; }
+figure { position: relative; float: right; width: 220px; margin: 4px 0 20px 48px; }
+figcaption { position: absolute; inset: auto 0 14px; text-align: center; font-size: 13px; color: #fff; }
+
+li { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 4px 16px; padding-block: 18px; border-top: 1px solid var(--line); }
+li:first-child { border-top: 0; padding-top: 0; }
+li:last-child { padding-bottom: 0; }
+li > span { color: var(--soft); font-size: 14px; line-height: 26px; }
+.dates li { grid-template-columns: 112px minmax(0, 1fr); }
+.who, .where { color: var(--soft); font-size: 15px; }
+.who strong { color: var(--ink); font-weight: 600; }
+b { font-weight: 600; }
+#vitae h3 { margin: 30px 0 14px; }
+#vitae h2 + h3 { margin-top: 0; }
+
+footer { border-top: 1px solid var(--line); }
+footer p { padding-block: 22px; font-size: 14px; color: var(--soft); }
+
+@media (max-width: 620px) {
+  nav { justify-content: space-between; gap: 6px; }
+  figure { float: none; width: 180px; margin: 0 0 22px; }
+  .dates li { grid-template-columns: minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
