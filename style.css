@@ -113,6 +113,15 @@ figcaption span { color: var(--ink); font-weight: 600; }
 .line .talk { --c: light-dark(#7b3f58, #dd94b0); } .line .essay { --c: light-dark(#46618a, #9db8e2); }
 .line .milestone { --c: var(--soft); }
 .line .training { --c: light-dark(#1f6b73, #84c9d1); }
+/* Paper news: highlighted card with a party popper. */
+.line .paper > p { background: light-dark(#dcebe0, #20392e); padding: 0 18px 14px; font-weight: 600; }
+.line .paper > .meta { padding: 12px 18px 4px; border-radius: 12px 12px 0 0; font-weight: 400; color: light-dark(#4f5f55, #b9cdc1); }
+.line .paper > p:last-child { border-radius: 0 0 12px 12px; }
+.line .paper::before { top: 13px; }
+.party { display: inline-block; width: 26px; height: 26px; vertical-align: -6px; margin-right: 8px; }
+.party .cone { fill: #e0a63a; } .party .band { fill: #b4562b; }
+.party .str { fill: none; stroke: var(--leaf); stroke-width: 2.2; stroke-linecap: round; }
+.party .b1 { fill: #b4562b; } .party .b2 { fill: light-dark(#7b3f58, #dd94b0); } .party .b3 { fill: #e0a63a; }
 .more { margin: 20px 0 0 37px; font-size: 15px; font-weight: 600; }
 .more a { text-decoration: none; }
 #all-news h2 { margin: 48px 0 18px; }
