@@ -112,6 +112,7 @@ figcaption span { color: var(--ink); font-weight: 600; }
 .line .paper { --c: var(--leaf); } .line .award { --c: var(--brown); }
 .line .talk { --c: light-dark(#7b3f58, #dd94b0); } .line .essay { --c: light-dark(#46618a, #9db8e2); }
 .line .milestone { --c: var(--soft); }
+.line .training { --c: light-dark(#1f6b73, #84c9d1); }
 .more { margin: 20px 0 0 37px; font-size: 15px; font-weight: 600; }
 .more a { text-decoration: none; }
 #all-news h2 { margin: 48px 0 18px; }
